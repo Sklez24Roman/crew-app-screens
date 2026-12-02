@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>E7. Layovers tab, bottom notice - темна тема</title>
+<link rel="stylesheet" href="../../assets/fonts.css">
+<link rel="stylesheet" href="../../assets/screen.css">
+<style>:root{--backdrop:#041B36;--ink:#CFE4FA}
+.pv-frame a{color:#3A8FCE}.pv-frame a:hover{color:#337eb5}
+@keyframes obToast { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes obConf { from { opacity: 0; transform: translate(0, 10px) scale(0.2); } to { opacity: 1; transform: translate(0, 0) scale(1); } }
+@keyframes obGrow { from { transform: scaleX(0.05); } to { transform: scaleX(1); } }
+@keyframes obPop { 0% { transform: scale(0.6); } 70% { transform: scale(1.12); } 100% { transform: scale(1); } }
+.ob-toast { animation: obToast 0.45s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.ob-conf { animation: obConf 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.ob-grow { transform-origin: left center; animation: obGrow 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+.ob-pop { animation: obPop 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+@media (prefers-reduced-motion: reduce) { .ob-toast, .ob-conf, .ob-grow, .ob-pop { animation: none; } }</style>
+</head>
+<body>
+<header class="pv-bar">
+  <a class="pv-link" href="../index.html#dark">Усі екрани</a>
+  <a class="pv-link" id="pv-prev" href="07-discover.html" aria-label="Попередній екран: E6. Discover with demo profiles, bottom notice">Назад</a>
+  <span class="pv-title">E7. Layovers tab, bottom notice</span>
+  <a class="pv-link" id="pv-next" href="09-verify-email.html" aria-label="Наступний екран: E8. Verify sheet from the notice">Далі</a>
+  <a class="pv-link" href="../light/08-layovers.html">Світла тема</a>
+</header>
+<main class="pv-stage"><div class="pv-frame" lang="en">
+<div style="width: 390px; height: 844px; box-sizing: border-box; position: relative; overflow: hidden; background: radial-gradient(130% 90% at 50% 0%, #1161A8 0%, #0C4D93 45%, #093C76 100%); color: #ffffff; font-family: 'Montserrat', sans-serif;">
+<header style="position: absolute; left: 0; top: 47px; width: 390px; box-sizing: border-box; padding: 4px 30px 0; background: transparent; z-index: 3;">
+    <div style="position: relative; display: flex; align-items: center; gap: 12px; min-height: 30px;">
+      <img src="../../assets/img/logo.svg" alt="Logo" style="height: 38px; width: auto; display: block; flex-shrink: 0;">
+      <h1 style="margin: 0; flex: 1 1 auto; min-width: 0; font-size: 20px; font-weight: 700; color: #ffffff;">Layovers</h1>
+      <a href="#" style="position: absolute; top: 0; right: 0; width: 93px; height: 38px; box-sizing: border-box; padding: 0 14px; display: flex; align-items: center; justify-content: center; border-radius: 28px; background: #F2890C; color: #ffffff; font-size: 14px; font-weight: 600; letter-spacing: 0.3px; text-decoration: none;">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex-shrink: 0; margin-right: 8px;"><path d="M9 12H15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M12 9L12 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M20 12C20 16.4183 16.4183 20 12 20C7.58172 20 4 16.4183 4 12C4 7.58172 7.58172 4 12 4C16.4183 4 20 7.58172 20 12Z" stroke="currentColor" stroke-width="1.5"></path></svg>
+        New
+      </a>
+    </div>
+    <div style="margin-top: 10px; height: 1px; background: rgba(255, 255, 255, 0.11);"></div>
+  </header>
+<main style="position: absolute; left: 30px; top: 100px; width: 330px; bottom: 0; padding-top: 14px; box-sizing: border-box; overflow: hidden;">
+    <article style="background: rgba(6, 26, 49, 0.46); border: 1px solid rgba(255, 255, 255, 0.11); border-radius: 14px; padding: 14px;">
+      <div style="display: flex; align-items: center; justify-content: space-between; gap: 10px;">
+        <div style="display: flex; align-items: center; gap: 6px; flex: 1 1 auto; min-width: 0; flex-wrap: wrap; transform: translateY(-1px);">
+          <span style="display: inline-flex; align-items: center; gap: 8px; height: 18px; padding: 0 8px; border-radius: 5px; background: #34C759; color: #ffffff; font-size: 12px; font-weight: 700; white-space: nowrap;">
+            <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true" style="flex-shrink: 0; margin-left: -3px;"><path d="M15 9.00156C15 10.5587 12.0021 13.6667 8.99189 13.6667C5.98168 13.6667 3 10.5587 3 9.00156C3 7.44444 5.99512 4.3334 8.99861 4.33333C12.0021 4.33326 15 7.44444 15 9.00156Z" stroke="currentColor" stroke-width="1.5"></path><path d="M11.25 9C11.25 10.2426 10.2426 11.25 9 11.25C7.75736 11.25 6.75 10.2426 6.75 9C6.75 7.75736 7.75736 6.75 9 6.75C10.2426 6.75 11.25 7.75736 11.25 9Z" stroke="currentColor" stroke-width="1.5"></path></svg>Saved</span>
+        </div>
+        <div style="display: flex; align-items: center; gap: 8px; margin-left: auto; flex-shrink: 0;">
+          <a href="#" aria-label="Edit layover" style="width: 36px; height: 36px; box-sizing: border-box; border-radius: 11px; background: #1E70C4; color: #ffffff; display: flex; align-items: center; justify-content: center; text-decoration: none;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M13.9995 7C14.9995 8.49992 15.9995 9.49992 17.4995 10.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path><path d="M19.2611 8.80654C19.5448 8.52472 19.6388 8.09789 19.465 7.73773C18.8509 6.46481 18.0399 5.65351 16.7886 5.06028C16.4328 4.89162 16.0136 4.98506 15.7342 5.26253L5.7596 15.1711C5.57063 15.3588 5.46436 15.6141 5.46436 15.8805L5.46436 18.4998C5.46436 18.7759 5.68821 18.9998 5.96436 18.9998H8.58755C8.85161 18.9998 9.10496 18.8954 9.2923 18.7093L19.2611 8.80654Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+          </a>
+          <button type="button" aria-label="Delete layover" style="width: 36px; height: 36px; box-sizing: border-box; padding: 0; border-radius: 11px; background: rgba(255, 122, 122, 0.15); border: 1px solid rgba(255, 122, 122, 0.45); color: #FF7A7A; display: flex; align-items: center; justify-content: center;">
+            <svg width="18" height="18" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M 28 7 C 25.243 7 23 9.243 23 12 L 23 15 L 13 15 C 11.896 15 11 15.896 11 17 C 11 18.104 11.896 19 13 19 L 15.109375 19 L 16.792969 49.332031 C 16.970969 52.510031 19.600203 55 22.783203 55 L 41.216797 55 C 44.398797 55 47.029031 52.510031 47.207031 49.332031 L 48.890625 19 L 51 19 C 52.104 19 53 18.104 53 17 C 53 15.896 52.104 15 51 15 L 41 15 L 41 12 C 41 9.243 38.757 7 36 7 L 28 7 z M 28 11 L 36 11 C 36.552 11 37 11.449 37 12 L 37 15 L 27 15 L 27 12 C 27 11.449 27.448 11 28 11 z M 19.113281 19 L 44.886719 19 L 43.212891 49.109375 C 43.153891 50.169375 42.277797 51 41.216797 51 L 22.783203 51 C 21.723203 51 20.846109 50.170328 20.787109 49.111328 L 19.113281 19 z M 32 23.25 C 31.033 23.25 30.25 24.034 30.25 25 L 30.25 45 C 30.25 45.966 31.033 46.75 32 46.75 C 32.967 46.75 33.75 45.966 33.75 45 L 33.75 25 C 33.75 24.034 32.967 23.25 32 23.25 z M 24.642578 23.251953 C 23.677578 23.285953 22.922078 24.094547 22.955078 25.060547 L 23.652344 45.146484 C 23.685344 46.091484 24.462391 46.835938 25.400391 46.835938 C 25.421391 46.835938 25.441891 46.835938 25.462891 46.835938 C 26.427891 46.801938 27.183391 45.991391 27.150391 45.025391 L 26.453125 24.939453 C 26.419125 23.974453 25.606578 23.228953 24.642578 23.251953 z M 39.355469 23.251953 C 38.388469 23.224953 37.580875 23.974453 37.546875 24.939453 L 36.849609 45.025391 C 36.815609 45.991391 37.571109 46.801938 38.537109 46.835938 C 38.558109 46.836938 38.578609 46.835938 38.599609 46.835938 C 39.537609 46.835938 40.314656 46.091484 40.347656 45.146484 L 41.044922 25.060547 C 41.078922 24.094547 40.321469 23.285953 39.355469 23.251953 z"></path></svg>
+          </button>
+        </div>
+      </div>
+      <div style="margin: 10px 0 0; display: flex; flex-direction: column; gap: 10px;">
+        <div style="border: 1px solid rgba(255, 255, 255, 0.11); border-radius: 12px; padding: 0 16px;">
+          <div style="display: grid; grid-template-columns: auto 1fr; column-gap: 13px; row-gap: 2px; align-items: center; padding: 10px 0;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="grid-column: 1; grid-row: 1 / 3; color: #8EC6FF; transform: rotate(-15deg);"><path d="M14.5 14H17.75C18.9926 14 20 12.9926 20 11.75C20 10.5074 18.9926 9.5 17.75 9.5H7.54141C7.51489 9.5 7.48946 9.48946 7.4707 9.47071L6.02928 8.02929C6.01053 8.01054 5.98509 8 5.95857 8H3.19637C3.11464 8 3.06743 8.09272 3.1155 8.15882L6.7593 13.1691C6.91355 13.3811 7.14495 13.5242 7.40364 13.5673L9.99999 14" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path><path d="M14.4999 14L10.2841 17.7474C10.101 17.9101 9.86465 18 9.61974 18H6.72031C6.6344 18 6.58848 17.8988 6.64505 17.8341L9.99993 14" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path><path d="M11.5 6.5H8.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path></svg>
+            <span style="grid-column: 2; grid-row: 1; font-size: 12px; font-weight: 400; letter-spacing: 0.3px; color: rgba(255, 255, 255, 0.66);">Departure airport</span>
+            <span style="grid-column: 2; grid-row: 2; font-size: 15px; font-weight: 700; color: #ffffff;">KBP - Boryspil International Airport</span>
+          </div>
+        </div>
+        <div style="border: 1px solid rgba(255, 255, 255, 0.11); border-radius: 12px; padding: 0 16px;">
+          <div style="display: grid; grid-template-columns: auto 1fr; column-gap: 13px; row-gap: 2px; align-items: center; padding: 10px 0;">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="grid-column: 1; grid-row: 1 / 3; color: #8EC6FF; transform: rotate(15deg);"><path d="M14.5 14H17.75C18.9926 14 20 12.9926 20 11.75C20 10.5074 18.9926 9.5 17.75 9.5H7.54141C7.51489 9.5 7.48946 9.48946 7.4707 9.47071L6.02928 8.02929C6.01053 8.01054 5.98509 8 5.95857 8H3.19637C3.11464 8 3.06743 8.09272 3.1155 8.15882L6.7593 13.1691C6.91355 13.3811 7.14495 13.5242 7.40364 13.5673L9.99999 14" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path><path d="M14.4999 14L10.2841 17.7474C10.101 17.9101 9.86465 18 9.61974 18H6.72031C6.6344 18 6.58848 17.8988 6.64505 17.8341L9.99993 14" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path><path d="M11.5 6.5H8.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path></svg>
+            <span style="grid-column: 2; grid-row: 1; font-size: 12px; font-weight: 400; letter-spacing: 0.3px; color: rgba(255, 255, 255, 0.66);">Arrival airport</span>
+            <span style="grid-column: 2; grid-row: 2; font-size: 15px; font-weight: 700; color: #ffffff;">LIS - Humberto Delgado Airport</span>
+          </div>
+        </div>
+      </div>
+      <div style="margin: 12px 0 2px; border: 1px solid rgba(255, 255, 255, 0.11); border-radius: 16px;">
+        <div style="display: flex; align-items: stretch;">
+          <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 14px;">
+            <div style="display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.3px; color: rgba(255, 255, 255, 0.66);">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true" style="flex-shrink: 0; color: #8EC6FF;"><path d="M15 8.43749V6.375C15 5.13236 13.9926 4.125 12.75 4.125H5.25C4.00736 4.125 3 5.13236 3 6.375V12C3 13.2426 4.00736 14.25 5.25 14.25H9.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path><path d="M15 7.5H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path><path d="M6 5.25V3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M9 5.25V3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M12 5.25V3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M15 12.75L13.7652 13.9848C13.6187 14.1313 13.3813 14.1313 13.2348 13.9848L12 12.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path><path d="M13.5 10.5L13.5 13.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+              <span>Staying from</span>
+            </div>
+            <span style="font-size: 14px; font-weight: 700; color: #ffffff; line-height: 1.2;">Dec 12, 6:40 PM</span>
+          </div>
+          <div style="width: 1px; background: rgba(255, 255, 255, 0.11); align-self: stretch; margin: 10px 0;"></div>
+          <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 10px 14px;">
+            <div style="display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; letter-spacing: 0.3px; color: rgba(255, 255, 255, 0.66);">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true" style="flex-shrink: 0; color: #8EC6FF;"><path d="M15 8.43749V6.375C15 5.13236 13.9926 4.125 12.75 4.125H5.25C4.00736 4.125 3 5.13236 3 6.375V12C3 13.2426 4.00736 14.25 5.25 14.25H9.75" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path><path d="M15 7.5H3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path><path d="M6 5.25V3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M9 5.25V3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M12 5.25V3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M12 12L13.2348 10.7652C13.3813 10.6187 13.6187 10.6187 13.7652 10.7652L15 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path><path d="M13.5 14.25L13.5 11.25" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+              <span>Staying until</span>
+            </div>
+            <span style="font-size: 14px; font-weight: 700; color: #ffffff; line-height: 1.2;">Dec 14, 9:15 AM</span>
+          </div>
+        </div>
+        <div style="display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-top: 1px solid rgba(255, 255, 255, 0.11); background: rgba(255, 255, 255, 0.07); font-size: 12px; font-weight: 600; color: rgba(255, 255, 255, 0.66); border-radius: 0 0 16px 16px;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex-shrink: 0;"><circle cx="11.946" cy="11.946" r="10.974" stroke="currentColor" stroke-width="2"></circle><path d="M11.946 5.676V11.946" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path><path d="M11.946 11.946H16.648" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path></svg>
+          <span>Staying in Lisbon - 1d 14h</span>
+        </div>
+      </div>
+      <div style="margin: 16px 0 0; display: flex; flex-direction: column; gap: 10px;">
+        <p style="display: flex; align-items: center; gap: 8px; margin: 0; font-size: 14px; font-weight: 700; color: rgba(255, 255, 255, 0.66);">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="flex-shrink: 0; color: #8EC6FF;"><path d="M15.7051 5C13.5107 5 12.6272 6.68809 12.074 7.40759C12.0361 7.45686 11.9639 7.45685 11.9261 7.40759C11.3727 6.68808 10.4859 5 8.29311 5C6 5 4 7.2483 4 10.191C4 15 10.2531 19 12 19C13.7469 19 20 15 20 10.191C20 7.2483 18 5 15.7051 5Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+          Planned interests
+        </p>
+        <div style="display: flex; flex-wrap: wrap; gap: 14px;">
+          <span style="display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px; border-radius: 8px; color: rgba(255, 255, 255, 0.66); font-size: 14px; font-weight: 700; line-height: 1; letter-spacing: 0.01em; white-space: nowrap;">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" style="flex-shrink: 0;"><path d="M2.5 1.66669V7.50002C2.5 8.41669 3.25 9.16669 4.16667 9.16669H7.5C7.94203 9.16669 8.36595 8.99109 8.67851 8.67853C8.99107 8.36597 9.16667 7.94205 9.16667 7.50002V1.66669" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M5.8335 1.66669V18.3334" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M17.5002 12.5V1.66669C16.3951 1.66669 15.3353 2.10567 14.5539 2.88708C13.7725 3.66848 13.3335 4.72828 13.3335 5.83335V10.8334C13.3335 11.75 14.0835 12.5 15.0002 12.5H17.5002ZM17.5002 12.5V18.3334" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            Food
+          </span>
+          <span style="display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px; border-radius: 8px; color: rgba(255, 255, 255, 0.66); font-size: 14px; font-weight: 700; line-height: 1; letter-spacing: 0.01em; white-space: nowrap;">
+            <svg width="20" height="20" viewBox="0 0 18 16" fill="none" aria-hidden="true" style="flex-shrink: 0;"><path d="M0.75 5.25C0.75 3.59315 2.09315 2.25 3.75 2.25H4.37854C4.97269 2.25 5.53278 1.97261 5.89286 1.5C6.25294 1.02739 6.81302 0.75 7.40717 0.75H10.0928C10.687 0.75 11.2471 1.02739 11.6071 1.5C11.9672 1.97261 12.5273 2.25 13.1215 2.25H13.75C15.4069 2.25 16.75 3.59315 16.75 5.25V12.25C16.75 13.9069 15.4069 15.25 13.75 15.25H3.75C2.09315 15.25 0.75 13.9069 0.75 12.25V5.25Z" stroke="currentColor" stroke-width="1.5"></path><path d="M12.25 8.25C12.25 10.183 10.683 11.75 8.75 11.75C6.817 11.75 5.25 10.183 5.25 8.25C5.25 6.317 6.817 4.75 8.75 4.75C10.683 4.75 12.25 6.317 12.25 8.25Z" stroke="currentColor" stroke-width="1.5"></path></svg>
+            Photography
+          </span>
+          <span style="display: inline-flex; align-items: center; gap: 10px; padding: 6px 14px; border-radius: 8px; color: rgba(255, 255, 255, 0.66); font-size: 14px; font-weight: 700; line-height: 1; letter-spacing: 0.01em; white-space: nowrap;">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" style="flex-shrink: 0;"><path d="M8.3335 1.66669V3.33335" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M11.6665 1.66669V3.33335" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M13.3333 6.66669C13.5543 6.66669 13.7663 6.75448 13.9226 6.91076C14.0789 7.06705 14.1667 7.27901 14.1667 7.50002V14.1667C14.1667 15.0507 13.8155 15.8986 13.1904 16.5237C12.5652 17.1488 11.7174 17.5 10.8333 17.5H5.83333C4.94928 17.5 4.10143 17.1488 3.47631 16.5237C2.85119 15.8986 2.5 15.0507 2.5 14.1667V7.50002C2.5 7.27901 2.5878 7.06705 2.74408 6.91076C2.90036 6.75448 3.11232 6.66669 3.33333 6.66669H15C15.8841 6.66669 16.7319 7.01788 17.357 7.643C17.9821 8.26812 18.3333 9.11597 18.3333 10C18.3333 10.8841 17.9821 11.7319 17.357 12.357C16.7319 12.9822 15.8841 13.3334 15 13.3334H14.1667" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path><path d="M5 1.66669V3.33335" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+            Coffee
+          </span>
+        </div>
+      </div>
+    </article>
+    <div style="margin-top: 16px; display: flex; align-items: center; gap: 8px; color: rgba(255, 255, 255, 0.72);">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="display: block; flex-shrink: 0;"><path d="M5.28955 12.6111C5.28955 10.9542 6.6327 9.61108 8.28955 9.61108H15.7106C17.3675 9.61108 18.7106 10.9542 18.7106 12.6111V17C18.7106 18.6568 17.3675 20 15.7106 20H8.28955C6.6327 20 5.28955 18.6568 5.28955 17V12.6111Z" stroke="currentColor" stroke-width="1.5"></path><path d="M8.16553 9.61111H15.8347V7.83459C15.8347 5.7168 14.1179 4 12.0001 4C9.88233 4 8.16553 5.7168 8.16553 7.83459V9.61111Z" stroke="currentColor" stroke-width="1.5"></path><path d="M12 16.5V14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+      <span style="flex: 1; line-height: 1.3; font-size: 14px; font-weight: 400;">Crew on this layover stay hidden until your airline email is verified.</span>
+    </div>
+  </main><aside role="status" class="ob-toast" style="position: absolute; left: 16px; right: 16px; bottom: 102px; z-index: 6; box-sizing: border-box; padding: 12px 12px 12px 14px; border-radius: 16px; border: 1px solid rgba(142, 198, 255, 0.24); background: #0A3D74; box-shadow: 0 10px 30px rgba(2, 12, 26, 0.45); display: flex; align-items: center; gap: 12px;">
+    <span style="width: 36px; height: 36px; flex: none; border-radius: 50%; background: rgba(142, 198, 255, 0.13); color: #D6EAFF; display: flex; align-items: center; justify-content: center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="display: block; flex-shrink: 0;"><path d="M12 3.5L18.5 6V11.2C18.5 15.3 15.8 18.9 12 20.5C8.2 18.9 5.5 15.3 5.5 11.2V6L12 3.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"></path><path d="M9 12L11.2 14.2L15.2 9.8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span>
+    <div style="flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px;">
+      <p style="margin: 0; font-size: 14px; font-weight: 700; line-height: 1.3; color: #ffffff;">Layover saved</p>
+      <p style="margin: 0; font-size: 12px; line-height: 1.4; color: rgba(255, 255, 255, 0.72);">Verify your airline email to see who is there.</p>
+    </div>
+    <a href="09-verify-email.html" style="flex: none; height: 44px; padding: 0 18px; box-sizing: border-box; display: flex; align-items: center; justify-content: center; border-radius: 22px; background: #1E70C4; color: #ffffff; font-family: 'Montserrat', sans-serif; font-size: 14px; font-weight: 600; text-decoration: none;">Verify</a>
+  </aside><div style="position: absolute; left: 0; bottom: 0; width: 390px; height: 96px; z-index: 5;"><nav aria-label="Main tabs" style="width: 390px; height: 96px; box-sizing: border-box; position: relative; display: flex; align-items: flex-end; justify-content: center; padding-bottom: 18px; font-family: 'Montserrat', sans-serif;">
+  <div style="position: relative; width: 294px; box-sizing: border-box; padding: 4px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); align-items: center; border-radius: 999px; border: 1px solid rgba(255, 255, 255, 0.1); background: rgba(5, 22, 44, 0.72); backdrop-filter: blur(22px) saturate(180%); -webkit-backdrop-filter: blur(22px) saturate(180%); box-shadow: 0 14px 36px rgba(142, 198, 255, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.14);">
+    <div aria-hidden="true" style="position: absolute; top: 2px; bottom: 2px; left: 75.5px; width: 71.5px; border-radius: 999px; background: linear-gradient(180deg, rgba(142, 198, 255, 0.22), rgba(142, 198, 255, 0.11)); border: 1px solid rgba(255, 255, 255, 0.55); box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85), inset 0 -2px 4px rgba(142, 198, 255, 0.14), 0 4px 12px rgba(142, 198, 255, 0.16); box-sizing: border-box;"></div>
+
+    <a href="#" style="position: relative; z-index: 1; height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; text-decoration: none; color: rgba(255, 255, 255, 0.66);">
+      
+      
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="margin-top: 6px; margin-bottom: 2px;"><path d="M16.0664 16.0667L19.4997 19.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path><path d="M18 11C18 14.866 14.866 18 11 18C7.13401 18 4 14.866 4 11C4 7.13401 7.13401 4 11 4C14.866 4 18 7.13401 18 11Z" stroke="currentColor" stroke-width="1.5"></path></svg>
+      
+      <span style="font-size: 11px; letter-spacing: -0.2px; white-space: nowrap; font-weight: 500;">Discover</span>
+    </a>
+
+    <a href="#" style="position: relative; z-index: 1; height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; text-decoration: none; color: #8EC6FF;">
+      <span style="position: relative; width: 28px; height: 28px; margin-top: 4px; display: flex; align-items: center; justify-content: center;">
+        
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="transform: rotate(15deg) translateY(2px);"><path fill-rule="evenodd" clip-rule="evenodd" d="M14.5 14H17.75C18.9926 14 20 12.9926 20 11.75C20 10.5074 18.9926 9.5 17.75 9.5H7.54141C7.51489 9.5 7.48946 9.48946 7.4707 9.47071L6.02928 8.02929C6.01053 8.01054 5.98509 8 5.95857 8H3.19637C3.11464 8 3.06743 8.09272 3.1155 8.15882L6.7593 13.1691C6.91355 13.3811 7.14495 13.5242 7.40364 13.5673L9.99999 14L6.64505 17.8341C6.58848 17.8988 6.6344 18 6.72031 18H9.61974C9.86465 18 10.101 17.9101 10.2841 17.7474L14.5 14Z" fill="currentColor"></path><path d="M8.5 6.5H11.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round"></path></svg>
+        
+        
+        
+      </span>
+      <span style="font-size: 11px; letter-spacing: -0.2px; white-space: nowrap; font-weight: 700;">Layovers</span>
+    </a>
+
+    <a href="#" style="position: relative; z-index: 1; height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; text-decoration: none; color: rgba(255, 255, 255, 0.66);">
+      <span style="position: relative; width: 24px; height: 24px; margin-top: 6px; margin-bottom: 2px; display: flex; align-items: center; justify-content: center;">
+        
+        
+          <svg width="24" height="23" viewBox="0 0 24 23" fill="none" aria-hidden="true"><path d="M4 8.01869C4 6.35151 5.34315 5 7 5H17C18.6569 5 20 6.35151 20 8.01869V14.0561C20 15.7232 18.6569 17.0748 17 17.0748H7.15139C7.05268 17.0748 6.95617 17.1042 6.87404 17.1593L4.15547 18.9829C4.08901 19.0275 4 18.9796 4 18.8992V8.01869Z" stroke="currentColor" stroke-width="1.5"></path></svg>
+        
+        
+      </span>
+      <span style="font-size: 11px; letter-spacing: -0.2px; white-space: nowrap; font-weight: 500;">Messages</span>
+    </a>
+
+    <a href="#" style="position: relative; z-index: 1; height: 52px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; text-decoration: none; color: rgba(255, 255, 255, 0.66);">
+      
+      
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="margin-top: 6px; margin-bottom: 2px;"><circle cx="12" cy="8.5" r="4" stroke="currentColor" stroke-width="1.5"></circle><path d="M4.5 20.5c1.3-4 4.2-6 7.5-6s6.2 2 7.5 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"></path></svg>
+      
+      <span style="font-size: 11px; letter-spacing: -0.2px; white-space: nowrap; font-weight: 500;">Profile</span>
+    </a>
+  </div>
+</nav></div>
+</div>
+</div></main>
+<script src="../../assets/screen.js"></script>
+</body>
+</html>
