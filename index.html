@@ -6,79 +6,58 @@
 <meta name="robots" content="noindex">
 <title>Варіанти онбордингу</title>
 <link rel="stylesheet" href="assets/fonts.css">
-<link rel="stylesheet" href="assets/index.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F4F7FA;color:#1D1E1B;font-family:'Montserrat',system-ui,sans-serif;line-height:1.45}
+.wrap{max-width:980px;margin:0 auto;padding:40px 20px 64px}
+h1{margin:0;font-size:28px;line-height:1.2;color:#094D8D;letter-spacing:-.3px}
+.lead{margin:8px 0 0;color:#64748B;font-size:14px;max-width:60ch}
+.variants{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.variant{display:flex;flex-direction:column;gap:8px;height:100%;padding:20px;border-radius:18px;background:#fff;border:1px solid #DDE5EE;text-decoration:none;color:inherit;transition:transform .15s ease,box-shadow .15s ease}
+.variant:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(9,77,141,.16)}
+.variant:focus-visible{outline:2px solid #F1870D;outline-offset:2px}
+.tag{font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;color:#C2410C}
+.vt{font-size:17px;font-weight:700;line-height:1.3;color:#094D8D;text-wrap:balance}
+.go{margin-top:auto;padding-top:10px;font-size:13px;font-weight:600;color:#64748B}
+@media (prefers-reduced-motion:reduce){.variant{transition:none}}
+</style>
 </head>
 <body>
 <div class="wrap">
-  <header class="top">
-    <div>
-      <h1>Варіанти онбордингу</h1>
-      <p class="lead">Шість варіантів реєстрації та верифікації члена екіпажу. Кожен варіант це окремий клікабельний прототип у світлій і темній темах.</p>
-    </div>
-  </header>
+  <h1>Варіанти онбордингу</h1>
+  <p class="lead">Шість клікабельних прототипів реєстрації та верифікації члена екіпажу. Кожен відкривається окремою сторінкою.</p>
   <ul class="variants">
-    <li><a class="variant" href="enter-first/index.html">
-      <span class="strip">
-        <span class="thumb"><iframe src="enter-first/light/04-sign-up.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-        <span class="thumb"><iframe src="enter-first/light/07-discover-locked.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-        <span class="thumb"><iframe src="enter-first/light/10-verified.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-      </span>
+    <li><a class="variant" href="enter-first/">
       <span class="tag">Варіант A</span>
       <span class="vt">Спершу в застосунок, верифікація потім</span>
-      <span class="meta">10 екранів, світла і темна теми</span>
+      <span class="go">Відкрити прототип</span>
     </a></li>
-    <li><a class="variant" href="last-step/index.html">
-      <span class="strip">
-        <span class="thumb"><iframe src="last-step/light/04-sign-up.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-        <span class="thumb"><iframe src="last-step/light/06-last-step.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-        <span class="thumb"><iframe src="last-step/light/13-verified.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-      </span>
+    <li><a class="variant" href="last-step/">
       <span class="tag">Варіант B</span>
       <span class="vt">One last step наприкінці онбордингу</span>
-      <span class="meta">13 екранів, світла і темна теми</span>
+      <span class="go">Відкрити прототип</span>
     </a></li>
-    <li><a class="variant" href="work-email/index.html">
-      <span class="strip">
-        <span class="thumb"><iframe src="work-email/light/04-sign-up.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-        <span class="thumb"><iframe src="work-email/light/07-other-email-last-step.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-        <span class="thumb"><iframe src="work-email/light/12-verified.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-      </span>
+    <li><a class="variant" href="work-email/">
       <span class="tag">Варіант C</span>
       <span class="vt">Робоча пошта авіакомпанії як найкоротший шлях</span>
-      <span class="meta">12 екранів, світла і темна теми</span>
+      <span class="go">Відкрити прототип</span>
     </a></li>
-    <li><a class="variant" href="step-modal/index.html">
-      <span class="strip">
-        <span class="thumb"><iframe src="step-modal/light/03-sign-up.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-        <span class="thumb"><iframe src="step-modal/light/06-discover.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-        <span class="thumb"><iframe src="step-modal/light/10-verified.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-      </span>
+    <li><a class="variant" href="step-modal/">
       <span class="tag">Варіант D</span>
       <span class="vt">Мікс C та E, модалка One step left</span>
-      <span class="meta">10 екранів, світла і темна теми</span>
+      <span class="go">Відкрити прототип</span>
     </a></li>
-    <li><a class="variant" href="blur-notice/index.html">
-      <span class="strip">
-        <span class="thumb"><iframe src="blur-notice/light/04-sign-up.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-        <span class="thumb"><iframe src="blur-notice/light/07-discover.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-        <span class="thumb"><iframe src="blur-notice/light/10-verified.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-      </span>
+    <li><a class="variant" href="blur-notice/">
       <span class="tag">Варіант E</span>
       <span class="vt">Блюр і нижнє сповіщення над таб-баром</span>
-      <span class="meta">10 екранів, світла і темна теми</span>
+      <span class="go">Відкрити прототип</span>
     </a></li>
-    <li><a class="variant" href="blurred-cards/index.html">
-      <span class="strip">
-        <span class="thumb"><iframe src="blurred-cards/light/03-sign-up.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-        <span class="thumb"><iframe src="blurred-cards/light/06-discover-blurred.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-        <span class="thumb"><iframe src="blurred-cards/light/09-verified.html#embed" loading="lazy" tabindex="-1" aria-hidden="true" title=""></iframe></span>
-      </span>
+    <li><a class="variant" href="blurred-cards/">
       <span class="tag">Варіант Анна</span>
       <span class="vt">Заблюрені картки на Discover</span>
-      <span class="meta">9 екранів, світла і темна теми</span>
+      <span class="go">Відкрити прототип</span>
     </a></li>
   </ul>
 </div>
-<script src="assets/index.js"></script>
 </body>
 </html>
