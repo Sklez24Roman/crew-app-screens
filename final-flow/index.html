@@ -67,6 +67,33 @@
 .fx .sx-text { animation: fxUp 0.45s ease-out 3.3s 1 backwards; }
 .fx .sx-cta { animation: fxUp 0.45s ease-out 3.6s 1 backwards; }
 @media (prefers-reduced-motion: reduce) { .fx .fx-a, .fx .fx-av, .fx .fx-hl, .fx .sx-text, .fx .sx-cta, .fx .sx-brand { animation: none; } }
+
+@keyframes fsCard1 { 0% { opacity: 0; transform: translateY(40px) scale(1); animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); } 11.9% { opacity: 1; transform: translateY(0) scale(1); } 86.6% { opacity: 1; transform: translateY(0) scale(1); animation-timing-function: cubic-bezier(0.5, 0, 0.2, 1); } 100% { opacity: 1; transform: translateY(0) scale(0.62); } }
+.fs .fs-card1 { animation: fsCard1 3.35s linear 2s 1 backwards; }
+@keyframes fsCard2 { 0% { opacity: 0; transform: translateY(40px) scale(1); animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1); } 14.5% { opacity: 1; transform: translateY(0) scale(1); } 83.6% { opacity: 1; transform: translateY(0) scale(1); animation-timing-function: cubic-bezier(0.5, 0, 0.2, 1); } 100% { opacity: 1; transform: translateY(0) scale(0.62); } }
+.fs .fs-card2 { animation: fsCard2 2.75s linear 5.4s 1 backwards; }
+@keyframes fsType { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes fsIn { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes fsHold { from, to { opacity: 1; } }
+.fs .fs-cap1 { animation: fxUp 0.35s ease-out 2s 1 backwards; }
+.fs .fs-cap2 { animation: fxUp 0.35s ease-out 5.4s 1 backwards; }
+.fs .fs-type { animation: fsType 0.6s steps(24, end) 2.5s 1 backwards; }
+.fs .fs-from { animation: fsIn 0.25s ease-out 3.2s 1 backwards; }
+.fs .fs-until { animation: fsIn 0.25s ease-out 3.4s 1 backwards; }
+.fs .fs-foot { animation: fsIn 0.25s ease-out 3.6s 1 backwards; }
+.fs .fs-vis { animation: fxPop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.4) 3.8s 1 backwards; }
+.fs .fs-match { animation: fxPop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.4) 4s 1 backwards; }
+.fs .fs-av1 { animation: fxPop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.4) 4.1s 1 backwards; }
+.fs .fs-av2 { animation: fxPop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.4) 4.22s 1 backwards; }
+.fs .fs-av3 { animation: fxPop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.4) 4.34s 1 backwards; }
+.fs .fs-row1 { animation: fsIn 0.3s ease-out 5.8s 1 backwards; }
+.fs .fs-row2 { animation: fsIn 0.3s ease-out 6s 1 backwards; }
+.fs .fs-btn-a { animation: fsHold 6.5s linear 0s 1; }
+.fs .fs-btn-b { animation: fxPop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.4) 6.5s 1 backwards; }
+.fs .fs-bubble { animation: fxPop 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.4) 6.9s 1 backwards; transform-origin: left bottom; }
+.fx.fs .sx-text { animation: fxUp 0.45s ease-out 8s 1 backwards; }
+.fx.fs .sx-cta { animation: fxUp 0.45s ease-out 2.3s 1 backwards; }
+@media (prefers-reduced-motion: reduce) { .fs [class*="fs-"], .fx.fs .sx-text, .fx.fs .sx-cta { animation: none; } }
 </style>
 </head>
 <body data-theme="light" data-name="Узгоджений варіант">
